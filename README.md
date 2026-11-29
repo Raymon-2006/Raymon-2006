@@ -1,7 +1,6 @@
-<img width="2125" height="575" alt="github-header-banner (8)" src="https://github.com/user-attachments/assets/ce6c4a12-9939-43c7-8472-19bdf37368e6" />
 
+<img width="1104" height="178" alt="hey-i-m-raymon-aryal-banner (2)" src="https://github.com/user-attachments/assets/e845be07-b6eb-481d-8461-6c6004d5e96e" />
 
-<img width="1412" height="178" alt="a-student-of-science-and-history-banner" src="https://github.com/user-attachments/assets/58215b6f-4f8d-421e-a376-eed68e93c1b0" />
 
 <img align="right" width="45%" src="https://github.com/user-attachments/assets/7a170444-d795-4e11-a472-9cdffa3b1581" alt="Nui Harime GIF">
 
@@ -9,7 +8,6 @@
 
 - Programming (Data Structures and Algorithms)
 - Pure Mathematics
-- Science (Physics and its emerging recent trends)
 - Machine Learning
 
 <br clear="right">
@@ -30,8 +28,8 @@
 
 ## Connect with Me
 
-- Discord: **reddwarfs**
-- Facebook: **Raymon Aryal**
+- Instagram: **_raymonaryal**
+- Facebook: Raymon Aryal
 
 <img width="250" height="250" alt="ryukoNewest" src="https://github.com/user-attachments/assets/db5932ad-2e49-49a2-8738-48df3ff74d12" />
 
