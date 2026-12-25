@@ -6,8 +6,7 @@
 
 ### Interests
 
-- Programming (Data Structures and Algorithms)
-- Pure Mathematics
+- Programming
 - Machine Learning
 
 <br clear="right">
